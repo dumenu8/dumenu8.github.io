@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeremy Tan | Senior Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: {
+                            850: '#1e293b',
+                            950: '#020617',
+                        },
+                        primary: {
+                            400: '#38bdf8', // Light Blue
+                            500: '#0ea5e9', // Blue
+                            600: '#0284c7', // Darker Blue
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300 antialiased selection:bg-primary-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-bold text-white tracking-tight">Jeremy Tan<span class="text-primary-400">.</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#skills" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">Skills</a>
+                        <a href="#experience" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">Experience</a>
+                        <a href="#contact" class="bg-primary-600 hover:bg-primary-500 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="pt-32 pb-20 md:pt-40 md:pb-28 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-primary-400 uppercase bg-primary-500/10 rounded-full border border-primary-500/20">
+                Available for Hire
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
+                Senior Software <br class="hidden md:block" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-indigo-400">Engineer</span>
+            </h1>
+            <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Full Stack Specialist (Java/Angular) pivoting into 
+                <span class="text-white font-semibold">Generative AI & Cloud Native Solutions</span>. 
+                Based in Thailand, delivering scalable architecture and innovative prototypes.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#skills" class="px-8 py-3.5 rounded-lg bg-white text-slate-900 font-semibold hover:bg-slate-200 transition-colors">
+                    View Technical Stack
+                </a>
+                <a href="mailto:lorling8@outlook.com" class="px-8 py-3.5 rounded-lg bg-slate-800 text-white font-semibold hover:bg-slate-700 border border-slate-700 transition-colors">
+                    Email Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="skills" class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Technical Expertise</h2>
+                <p class="text-slate-400">Merging solid enterprise engineering with bleeding-edge AI integration.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="bg-slate-950 p-8 rounded-2xl border border-primary-500/30 shadow-lg shadow-primary-500/10 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-primary-500/10 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        AI & Generative AI (Current Focus)
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Large Language Models (LLM)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">RAG Architecture</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Agentic AI (LangChain)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Model Context Protocol (MCP)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Vector Databases</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Google AI Tech</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-primary-300 text-sm border border-slate-700">Image/Video Gen</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700 hover:border-slate-600 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        Full Stack Development
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-sm text-slate-400 mb-2 font-semibold">Languages</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Java</span>
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">TypeScript</span>
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">SQL</span>
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">HTML5/CSS3</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-400 mb-2 font-semibold">Frameworks</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Angular</span>
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Servlet/JSP</span>
+                                <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Apache Tomcat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700 hover:border-slate-600 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                        Cloud & Infrastructure
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Azure</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Google Cloud</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Docker</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Kubernetes</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">Ubuntu</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 text-sm border border-slate-600">ArangoDB (NoSQL)</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700 hover:border-slate-600 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        Core Competencies
+                    </h3>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li class="flex items-start"><span class="text-primary-400 mr-2">▹</span> Microservices & Scalable System Design</li>
+                        <li class="flex items-start"><span class="text-primary-400 mr-2">▹</span> Frontend User-Centric Architecture</li>
+                        <li class="flex items-start"><span class="text-primary-400 mr-2">▹</span> Agile/Scrum & Technical Leadership</li>
+                        <li class="flex items-start"><span class="text-primary-400 mr-2">▹</span> Root Cause Analysis & Mentorship</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">Professional Journey</h2>
+        
+        <div class="relative border-l border-slate-800 ml-4 md:ml-6 space-y-12">
+            
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-[9px] top-0 h-5 w-5 rounded-full border-4 border-slate-900 bg-primary-500"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                    <h3 class="text-xl font-bold text-white">Freelance Developer</h3>
+                    <span class="text-sm font-mono text-primary-400">2020 - Present | Thailand</span>
+                </div>
+                <p class="text-slate-500 mb-4">Self-Employed</p>
+                <ul class="list-disc list-outside ml-4 text-slate-400 space-y-2">
+                    <li>Shipped Angular web apps and PWAs, focusing on high performance and responsiveness.</li>
+                    <li>Developed automated solutions including Web Scraping and integration of LINE, Whatsapp, and Telegram Bots.</li>
+                    <li>Engineered complex systems such as a Crypto auto-trading bot and Property Agent websites.</li>
+                    <li>Founder of SaaS startup <i>du-menu.com</i> (Prototype Engineering & Market Testing).</li>
+                </ul>
+            </div>
+
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-[9px] top-0 h-5 w-5 rounded-full border-4 border-slate-900 bg-slate-600"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                    <h3 class="text-xl font-bold text-white">Marketing IT Officer</h3>
+                    <span class="text-sm font-mono text-slate-500">2013 - 2020 | Thailand</span>
+                </div>
+                <p class="text-slate-500 mb-4">First State Marketing</p>
+                <ul class="list-disc list-outside ml-4 text-slate-400 space-y-2">
+                    <li>Designed scalable systems and mobile applications for international SMEs (US, Singapore, Thailand).</li>
+                    <li>Orchestrated the full software development lifecycle (SDLC), from requirements gathering to post-deployment maintenance.</li>
+                    <li>Executed technical SEO optimizations and performance-driven social media advertising to maximize client visibility.</li>
+                    <li><span class="text-slate-500 text-xs uppercase font-bold">Tech:</span> Java, .NET, Ionic, React Native, CDN.</li>
+                </ul>
+            </div>
+
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-[9px] top-0 h-5 w-5 rounded-full border-4 border-slate-900 bg-slate-600"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                    <h3 class="text-xl font-bold text-white">Full Stack Developer</h3>
+                    <span class="text-sm font-mono text-slate-500">2010 - 2013 | Philippines</span>
+                </div>
+                <p class="text-slate-500 mb-4">Silvergoose8</p>
+                <ul class="list-disc list-outside ml-4 text-slate-400 space-y-2">
+                    <li>Integrated various game provider APIs to expand business functions on an all-in-one platform.</li>
+                    <li>Developed backend admin sites for agents and government officials, alongside mobile sites for clients.</li>
+                    <li><span class="text-slate-500 text-xs uppercase font-bold">Tech:</span> Java, JSP, Oracle, jQuery, Cryptography.</li>
+                </ul>
+            </div>
+
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-[9px] top-0 h-5 w-5 rounded-full border-4 border-slate-900 bg-slate-600"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                    <h3 class="text-xl font-bold text-white">Software Engineer</h3>
+                    <span class="text-sm font-mono text-slate-500">2007 - 2010 | Singapore</span>
+                </div>
+                <p class="text-slate-500 mb-4">Accenture</p>
+                <ul class="list-disc list-outside ml-4 text-slate-400 space-y-2">
+                    <li><strong>Starhub SAP CRM:</strong> Executed complex data migration; cleaned and transformed business/customer data using PL/SQL.</li>
+                    <li><strong>Ministry of Education:</strong> Enhanced functions and features within the school administrative web system.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-900/50">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold text-white mb-8">Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-slate-950 rounded-lg border border-slate-800">
+                    <h3 class="text-lg font-semibold text-white">Bachelor of IT (Software Architecture)</h3>
+                    <p class="text-primary-400">Queensland University of Technology</p>
+                    <p class="text-slate-500 text-sm mt-1">2005 - 2007 @ Australia</p>
+                </div>
+                <div class="p-6 bg-slate-950 rounded-lg border border-slate-800">
+                    <h3 class="text-lg font-semibold text-white">Diploma in Info-Communications</h3>
+                    <p class="text-primary-400">Temasek Polytechnic</p>
+                    <p class="text-slate-500 text-sm mt-1">2000 - 2003 @ Singapore</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-12 bg-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">Let's Build Something Intelligent.</h2>
+            <p class="text-slate-400 mb-8">Currently open to opportunities in Full Stack Development and AI Engineering.</p>
+            
+            <a href="mailto:lorling8@outlook.com" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-medium rounded-md text-white bg-primary-600 hover:bg-primary-700 md:py-4 md:text-lg md:px-10 transition-all shadow-lg shadow-primary-500/20">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                lorling8@outlook.com
+            </a>
+
+            <div class="mt-12 text-slate-600 text-sm">
+                <p>Languages: English, Mandarin, Thai (Learning)</p>
+                <p class="mt-2">&copy; 2026 Jeremy Tan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
